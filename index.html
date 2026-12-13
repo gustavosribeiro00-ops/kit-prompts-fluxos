@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kit Prompts e Fluxos Prontos (n8n + IA)</title>
+  <meta name="description" content="15 fluxos JSON/base, checklist de implantação e guia de variáveis. R$ 29,90, pagamento único.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- ===== PIXEL =====
+       Cole aqui o código base do Pixel (Meta ou o indicado pela Nexofy).
+       Faça isso somente na versão publicada. Não coloque token de API de
+       Conversões nem outras chaves secretas neste arquivo.
+       ================= -->
+
+  <!-- ===== UTM =====
+       Cole aqui o script de rastreamento/UTM fornecido pela Nexofy.
+       Ele precisa repassar os parâmetros utm_* da URL da página para o
+       link de checkout (elementos com data-checkout).
+       =============== -->
+</head>
+<body>
+  <main>
+
+    <!-- 1. Headline -->
+    <section id="headline">
+      <h1>15 fluxos prontos em n8n e IA para organizar tarefas sem refazer tudo do zero.</h1>
+    </section>
+
+    <!-- 2. Carrossel -->
+    <section id="carrossel" aria-label="Fluxos do kit" aria-roledescription="carrossel">
+      <!-- Diagramas ilustrativos dos fluxos 01, 05 e 07 do kit. -->
+      <ul class="slides" tabindex="0">
+        <li><img src="assets/fluxo-1.png" alt="Diagrama do fluxo de triagem de e-mails: chega um e-mail, a IA classifica e resume, a resposta é validada e o registro vai para a planilha" width="1600" height="1200"></li>
+        <li><img src="assets/fluxo-2.png" alt="Diagrama do fluxo de atendimento no WhatsApp: a mensagem é recebida, a IA consulta o contexto, a resposta é validada e enviada e, se preciso, a equipe é avisada" width="1600" height="1200"></li>
+        <li><img src="assets/fluxo-3.png" alt="Diagrama do fluxo de classificação de leads: o lead chega via webhook, a IA classifica como quente, morno ou frio, a resposta é validada e o registro vai para a planilha" width="1600" height="1200"></li>
+      </ul>
+      <div class="controles" hidden>
+        <button type="button" data-dir="-1" aria-label="Imagem anterior">&#8249;</button>
+        <span class="contador" aria-live="polite"></span>
+        <button type="button" data-dir="1" aria-label="Próxima imagem">&#8250;</button>
+      </div>
+    </section>
+
+    <!-- 3. CTA principal -->
+    <section id="cta">
+      <!-- ===== WEBHOOK =====
+           A página NÃO chama webhook. Quem envia os eventos de compra é a
+           Cakto (servidor) para o n8n. Configure a URL no painel da Cakto e
+           nunca a escreva neste código. Veja DEPLOY.md.
+           =================== -->
+      <a class="botao" href="https://pay.cakto.com.br/3frkscw_1458221" data-checkout>Quero comprar</a>
+      <p class="aviso" role="status" hidden>Checkout ainda não configurado.</p>
+    </section>
+
+    <!-- 4. O que a pessoa vai receber -->
+    <section id="receber">
+      <h2>O que você vai receber</h2>
+      <ul class="lista">
+        <li>15 fluxos JSON/base</li>
+        <li>Checklist de implantação</li>
+        <li>Guia de variáveis</li>
+      </ul>
+    </section>
+
+    <!-- 5. Bônus -->
+    <section id="bonus">
+      <h2>Bônus</h2>
+      <ul class="lista">
+        <li>Checklist de revisão de prompts antes de publicar</li>
+      </ul>
+    </section>
+
+    <!-- 6. Plano e preço -->
+    <section id="preco">
+      <h2>Plano e preço</h2>
+      <div class="cartao">
+        <h3>Kit Prompts e Fluxos Prontos (n8n + IA)</h3>
+        <p class="preco">R$ 29,90</p>
+        <p>Pagamento único. Acesso imediato após confirmação.</p>
+      </div>
+    </section>
+
+    <!-- 7. Garantia -->
+    <section id="garantia">
+      <h2>Garantia</h2>
+      <p>Garantia de 7 dias. O reembolso é solicitado pelo canal oficial do checkout.</p>
+    </section>
+
+    <!-- 8. Sobre quem assina -->
+    <section id="sobre">
+      <h2>Sobre quem assina</h2>
+      <p>Gustavo dos Santos Ribeiro — estudante de Ciência de Dados e IA e criador de automações práticas (ProjetoLowTicket / Entendendo a Mente).</p>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section id="faq">
+      <h2>Perguntas frequentes</h2>
+      <details>
+        <summary>Funciona sem pagar plano caro de SaaS?</summary>
+        <p>Sim, os fluxos baseiam-se em estruturas exportáveis; você só precisa das suas próprias credenciais/contas nos serviços que decidir conectar. Alguns serviços externos podem ter custo próprio.</p>
+      </details>
+      <details>
+        <summary>Preciso saber programar do zero?</summary>
+        <p>Não precisa programar do zero; ajuda ter noção básica de JSON, credenciais e leitura de fluxo no n8n para adaptar os campos ao seu cenário.</p>
+      </details>
+      <details>
+        <summary>Como recebo o material?</summary>
+        <p>O acesso é liberado após a confirmação do pagamento no checkout, com os arquivos, o checklist de implantação e o guia de variáveis.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

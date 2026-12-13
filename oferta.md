@@ -1,0 +1,14 @@
+# Oferta
+- Nome: Kit Prompts e Fluxos Prontos (n8n + IA)
+- Preço: R$ 29,90 (pagamento único)
+- Prazo de acesso: Acesso imediato após confirmação
+- Garantia: 7 dias (reembolso solicitado pelo canal oficial do checkout)
+- O que a pessoa recebe: 15 fluxos JSON/base, checklist de implantação e guia de variáveis
+- Bônus: Checklist de revisão de prompts antes de publicar
+- Headline: 15 fluxos prontos em n8n e IA para organizar tarefas sem refazer tudo do zero.
+- FAQ:
+  - Funciona sem pagar plano caro de SaaS? Sim, os fluxos baseiam-se em estruturas exportáveis; você só precisa das suas próprias credenciais/contas nos serviços que decidir conectar. Alguns serviços externos podem ter custo próprio.
+  - Preciso saber programar do zero? Não precisa programar do zero; ajuda ter noção básica de JSON, credenciais e leitura de fluxo no n8n para adaptar os campos ao seu cenário.
+  - Como recebo o material? O acesso é liberado após a confirmação do pagamento no checkout, com os arquivos, o checklist de implantação e o guia de variáveis.
+- Quem assina: Gustavo dos Santos Ribeiro — estudante de Ciência de Dados e IA e criador de automações práticas (ProjetoLowTicket / Entendendo a Mente).
+- Checkout URL: {{CHECKOUT_URL}}

@@ -1,0 +1,97 @@
+:root {
+  --fundo: #ffffff;
+  --fundo-alt: #f5f6f8;
+  --texto: #16181d;
+  --destaque: #0f7a43;
+  --destaque-hover: #0b6035;
+  --borda: #e2e4e9;
+  --raio: 14px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Poppins", system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+section {
+  padding: 40px max(20px, calc((100% - 680px) / 2));
+}
+section:nth-of-type(n+4):nth-of-type(even) { background: var(--fundo-alt); }
+
+h1, h2, h3 { line-height: 1.25; text-align: center; }
+h1 { font-size: clamp(1.75rem, 6vw, 2.6rem); font-weight: 700; }
+h2 { font-size: 1.5rem; margin-bottom: 20px; }
+h3 { font-size: 1.15rem; }
+
+#headline { padding-bottom: 8px; }
+#carrossel, #cta { padding-top: 16px; padding-bottom: 16px; }
+#garantia, #sobre { text-align: center; }
+
+/* Carrossel */
+.slides {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  list-style: none;
+  border-radius: var(--raio);
+  scrollbar-width: none;
+}
+.slides li { flex: 0 0 100%; scroll-snap-align: start; }
+.slides img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+
+.controles { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: 12px; }
+.controles[hidden] { display: none; }
+.controles button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--borda);
+  border-radius: 50%;
+  background: var(--fundo);
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+/* CTA */
+.botao {
+  display: block;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 18px 28px;
+  border-radius: var(--raio);
+  background: var(--destaque);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.15rem;
+  text-align: center;
+  text-decoration: none;
+}
+.botao:hover { background: var(--destaque-hover); }
+.aviso { text-align: center; margin-top: 12px; font-size: .9rem; }
+
+:focus-visible { outline: 3px solid var(--destaque); outline-offset: 2px; }
+
+/* Listas, preço e FAQ */
+.lista { list-style: none; display: grid; gap: 12px; }
+.lista li, details {
+  background: var(--fundo);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 14px 18px;
+}
+
+.cartao {
+  text-align: center;
+  background: var(--fundo);
+  border: 2px solid var(--destaque);
+  border-radius: var(--raio);
+  padding: 28px 20px;
+}
+.preco { font-size: 2.4rem; font-weight: 700; margin: 8px 0; }
+
+details + details { margin-top: 12px; }
+summary { cursor: pointer; font-weight: 500; }
+details p { margin-top: 10px; }
